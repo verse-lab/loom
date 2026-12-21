@@ -28,8 +28,8 @@ variable {α : Type u} [CompleteLattice α]
 local instance : Loom.Order.CompleteLattice α := LoomMathlib.completeLatticeOfMathlib α
 
 example (a b : α) : a ⊓ b ≤ a := Std.min_le_left
-example (s : α → Prop) : Loom.Order.sInf s = sInf s := rfl
-example (s : α → Prop) : Loom.Order.sSup s = sSup s := rfl
+example (s : α → Prop) : Loom.Order.sInf s = sInf {a | s a} := rfl
+example (s : α → Prop) : Loom.Order.sSup s = sSup {a | s a} := rfl
 example (f : Sort v → α) : Loom.Order.iInf f = iInf f := rfl
 example (f : Sort v → α) : Loom.Order.iSup f = iSup f := rfl
 example (p : Prop) (f : p → α) : Loom.Order.iInf f = iInf f := rfl

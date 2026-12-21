@@ -22,8 +22,8 @@ def completeLatticeOfMathlib (α : Type u) [CompleteLattice α] :
   bot := ⊥
   le_top _ := le_top
   bot_le _ := bot_le
-  sInf := sInf
-  sSup := sSup
+  sInf s := sInf {a | s a}
+  sSup s := sSup {a | s a}
   sInf_le := sInf_le
   le_sInf := le_sInf
   le_sSup := le_sSup

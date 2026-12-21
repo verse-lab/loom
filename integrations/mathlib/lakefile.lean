@@ -5,7 +5,7 @@ package LoomMathlib
 
 require Loom from "../.."
 require mathlib from git "https://github.com/leanprover-community/mathlib4" @
-  "56a005855ea17e0b0958f73ec801ae140b0a1679" -- v4.35.0
+  "b19a33db3379b26e9dd8e640ee93c4f0548fca0a" -- v4.37.0
 
 @[default_target]
 lean_lib LoomMathlib where
